@@ -3,7 +3,7 @@
 
 ver: 0.2
 
-_author: Artur Gwoździowski_
+
 
 
 
